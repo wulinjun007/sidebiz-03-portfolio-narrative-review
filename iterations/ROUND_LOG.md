@@ -35,3 +35,9 @@
 - 本地 python3 -m http.server 8767 + Chrome headless：screenshots/r5-home.png、r5-scorer.png
 - Top3：promptfoo CLI 可装（0.128.0）；langgraph 未安装；docker 不可用；模型 Key 缺失 → 实测受限
 - 文案扫描：无「赋能/打造闭环」推销套话；CSS 无紫霓虹
+
+## 线上核验（2026-12-16 America/Los_Angeles）
+- https://wulinjun007.github.io/sidebiz-03-portfolio-narrative-review/ → HTTP 200
+- index.html / styles.css / app.js / diagrams/repo-01.svg / report.md / branch-flows.svg → HTTP 200
+- 仓库：https://github.com/wulinjun007/sidebiz-03-portfolio-narrative-review （main + gh-pages）
+- 未创建自定义 Actions workflow；使用 gh-pages 分支静态部署
