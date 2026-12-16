@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>方向 03｜作品集叙事框架 · 大厂评审自检 · 1v1 结构诊断</title>
+<meta name="description" content="设计/交互岗作品集叙事框架、大厂评审自检清单与 1v1 结构诊断工作台。米白批注室视觉，可交互打分器与 GitHub 工作流核验。"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<header class="nav"><div class="wrap nav-inner">
+  <div class="brand">Sidebiz 03 <span>· 评审批注台</span></div>
+  <nav>
+    <a href="#rewrite">需求重写</a>
+    · <a href="#ai-layers">AI 分层</a>
+    · <a href="#github">GitHub 18</a>
+    · <a href="#scorer">自检打分器</a>
+    · <a href="#branches">三分支</a>
+    · <a href="#risks">风险</a>
+    · <a href="#models">思维模型</a>
+    · <a href="#iterations">5 轮迭代</a>
+    · <a href="#verify">验证</a>
+    · <a href="report.md">长文报告</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+<section class="hero" style="border:0;padding-top:40px">
+  <div>
+    <div class="kicker">副业方向 03 · 证据：直接证据中 · 检索日 2026-12-16（America/Los_Angeles）</div>
+    <h1>作品集不是缺模板，<br/>是缺<span class="mark">可被评审拆穿的叙事</span></h1>
+    <p class="lead">面向设计 / 交互 / 游戏 UI 的校招、社招与转行求职者：六段叙事框架 + 大厂评审红线自检 + 1v1 结构诊断。本站是可扫读的评审批注台，不是又一份空话说明书。</p>
+    <p class="note">已知证据口径：小红书榜单「设计求职资料与 UI/交互/作品集服务」3 个商品累计已售 493（设计读心术 99/263、199/189、399/41）。¥29–79 叙事框架价位成交样本未知；不把通用简历店销量外推为本垂直成交。</p>
+  </div>
+  <figure class="hero-card anno">
+    <img src="assets/hero-web.jpg" alt="作品集评审桌面：米白纸面与赤陶红笔批注" width="1280" height="720"/>
+    <figcaption>场景图 1 · 评审批注桌（赤陶红笔 / 米白纸面 / 炭黑文件夹）</figcaption>
+  </figure>
+</section>
+
+<section id="rewrite">
+  <h2>第一件事 · 深度重写需求</h2>
+  <p class="sub">先回答专家标准四点，再重写方向 03 需求。</p>
+  <div class="grid-2">
+    <div class="card"><h3>① 顶尖专家会多做的事</h3><p>不只给框架模板：会先建立「评审目标函数」与可复现打分表；对同一作品集做双盲/对抗评审；强制每条红线引用原页；区分校招/社招/转 HMI 的权重；把售后边界写进合同式交付说明（不代写、不承诺过面）。</p></div>
+    <div class="card"><h3>② 一手素材（非二手整理稿）</h3><p>脱敏原作品集 PDF/网页、目标 JD 原文、真实面试追问记录、拒信/无回复样本、评审官公开分享的录用标准、投递时间线与版本 diff；而不是已经美化过的“成功案例 PPT”。</p></div>
+    <div class="card"><h3>③ 方法与工具</h3><p>六段叙事对齐、Rubric 加权打分、红队反证追问、LLM-as-judge + 人工校准、A/B 对照（单模型 vs 多模型）。工具：PDF 解析（Unstructured）、编排（LangGraph/Dify）、Eval（Promptfoo/Autorubric）、追踪（Langfuse）、浏览器抽取（browser-use）。</p></div>
+    <div class="card"><h3>④ 客观可信依据</h3><p>同一脱敏样本的可复现分数；红线条目可回链到页码；人工校准前后漂移日志；7 天验证的咨询问法分布（问模板 vs 问怎么讲项目）；GitHub 入选库均经 listCommits 核验（本站 18 库）。</p></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h3>重写后的完整需求（满足上述标准）</h3>
+    <p>在 7 天内，用脱敏作品集 PDF/网页 + 目标 JD 作为唯一输入，交付：①六段叙事对齐图；②按场景加权的大厂红线自检表（可复现打分）；③反证追问单；④1v1 结构诊断报告草稿（含引用）。禁止代写作品集与承诺录用。成功线：至少 N 次咨询中「怎么讲项目」占比高于「只要模板」；止损线：问模板占比过高或售后要求代改稿失控则降级为纯清单标品或停。</p>
+  </div>
+</section>
+
+<section id="ai-layers">
+  <h2>第二件事 · 不同年薪层级如何立刻用 AI 做方向 03</h2>
+  <p class="sub">核心区分：谁定义评价标准、谁掌握验证回路、谁控制目标函数。</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>层级</th><th>AI 角色</th><th>方向 03 立刻产生价值的用法</th><th>护城河</th></tr></thead>
+    <tbody>
+      <tr><td>30–80w</td><td>效率放大器</td><td>AI 填六段草稿与清单初稿，人全量审、补状态页与约束</td><td>垂直案例库 + 人工验收手感</td></tr>
+      <tr><td>100–300w</td><td>自动化实验台</td><td>自建诊断 Agent：批量跑消融（不同 rubric）、记录分数漂移</td><td>私有脱敏评测集 + 校准日志</td></tr>
+      <tr><td>500w–千万</td><td>假设生成器+红队</td><td>设计新评审范式（例如座舱安全约束维度），AI 攻击自己的诊断标准</td><td>新标尺被同行引用</td></tr>
+      <tr><td>上亿</td><td>路线沙盘</td><td>推演「清单标品 vs 1v1 高客单 vs 企业内训」资源分配与机会成本</td><td>下注权与品牌信任，而非 prompt</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="sample">
+  <h2>第三件事 · 统一样题与 GitHub 工作台研究</h2>
+  <p class="sub">样题：输入脱敏作品集 PDF/网页 + 目标岗位 JD → 本地客户端协同远程大模型 + 本地模型 + 多智能体 → 六段叙事拆解、大厂红线检查、反证追问、1v1 诊断草稿。通过标准：红线可引用原文；分数可复现；人工退回只重跑失败段。</p>
+  <div class="scene">
+    <figure><img src="assets/rubric-web.jpg" alt="六段叙事评审量表墙"/><figcaption>场景图 2 · Rubric 墙：Background→Reflection</figcaption></figure>
+    <figure><img src="assets/diagnosis-web.jpg" alt="1v1 诊断报告平铺"/><figcaption>场景图 3 · 1v1 诊断现场平铺</figcaption></figure>
+    <figure class="card" style="padding:14px"><h3>检索说明</h3><p>日期：2026-12-16（America/Los_Angeles）。主查询：portfolio review AI、design critique、LLM-as-judge、multi agent document review、rubric evaluation、resume ATS（邻近）。纳入：真实存在且 listCommits/源码核验；Stars 仅同分参考。评分：业务适配 40% + 本地远程协同 30% + 追踪恢复 20% + 维护许可 10%。</p></figure>
+  </div>
+</section>
+
+<section id="github">
+  <h2>排名总表 · 18 个真实仓库</h2>
+  <p class="sub">Top 3：promptfoo / langgraph / dify。本机缺完整 Docker 与部分模型 Key → 标为「实测受限」，附可复制试跑指令。最值得移植：把大厂红线写成 Promptfoo/Autorubric 可回归断言，并用 LangGraph checkpoint 支持超时与人工退回。</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>#</th><th>仓库</th><th>分</th><th>fit/collab/track/maint</th><th>机制与状态</th><th>可借用</th></tr></thead>
+    <tbody id="repo-body"></tbody>
+  </table></div>
+  <h3 style="margin-top:22px">逐项结构图</h3>
+  <div class="grid-2" id="repo-diagrams"></div>
+</section>
+
+<section id="branches">
+  <h2>分支演示 · 正常 / 超时 / 人工退回</h2>
+  <p class="sub">可切换查看三条路径；总图见 SVG。</p>
+  <div class="diagram" style="margin-bottom:12px"><object data="diagrams/branch-flows.svg" type="image/svg+xml" title="三条分支总图"></object></div>
+  <div class="tabs">
+    <button class="tab active" data-branch="normal" type="button">正常执行</button>
+    <button class="tab" data-branch="timeout" type="button">模型超时</button>
+    <button class="tab" data-branch="reject" type="button">人工退回</button>
+  </div>
+  <div id="branch-normal" class="card"><h3>Normal</h3><p>Intake → Parse → CritiqueAgents → RubricJudge → HumanGate(通过) → Report。通过：六段齐全、红线可引用、档位与分数一致。</p></div>
+  <div id="branch-timeout" class="card" hidden><h3>Timeout</h3><p>CritiqueAgents 超时 → Retry → FallbackLocalModel → PartialRubric → HumanGate 补全。禁止把 partial 伪造成满分解。</p></div>
+  <div id="branch-reject" class="card" hidden><h3>Human Reject</h3><p>退回 → AnnotateGaps → 仅重跑失败段 → RubricJudge → Report v2。人守目标函数，不手写整份报告。</p></div>
+</section>
+
+<section id="scorer">
+  <h2>可交互 · 大厂作品集评审自检打分器</h2>
+  <p class="sub">切换校招 / 社招 / 游戏转 HMI；勾选项目页完成度，实时输出叙事断层、红线预警与建议诊断档位。（演示逻辑，非承诺性测评）</p>
+  <div class="scorer">
+    <div class="card">
+      <div class="tabs" style="margin-bottom:8px">
+        <label class="tab"><input type="radio" name="scene" value="campus" checked/> 校招</label>
+        <label class="tab"><input type="radio" name="scene" value="social"/> 社招</label>
+        <label class="tab"><input type="radio" name="scene" value="hmi"/> 游戏转 HMI</label>
+      </div>
+      <div class="checks" id="check-list"></div>
+    </div>
+    <div class="outbox">
+      <h3>实时诊断输出</h3>
+      <div>场景：<span id="scene-out">—</span></div>
+      <div>综合分：<span id="score-num">—</span></div>
+      <div class="meter"><i id="score-meter"></i></div>
+      <div>建议档位：<strong id="tier-out">—</strong></div>
+      <p id="tier-note" style="color:#E8DFD2;font-size:13px"></p>
+      <div style="margin-top:10px">叙事断层</div>
+      <ul id="gaps-out"></ul>
+      <div>红线预警</div>
+      <ul id="red-out"></ul>
+    </div>
+  </div>
+</section>
+
+<section id="first-principles">
+  <h2>第四件事 · 第一性原理 7 问</h2>
+  <div class="grid-2">
+    <div class="card"><h3>1. 惯例 vs 真理</h3><p>照搬：厚重作品集、先秀视觉再讲故事、万能模板。习惯非真理：页数≠深度；模板≠叙事；“大厂同款配色”不等于过筛。</p></div>
+    <div class="card"><h3>2. 基础单元与溢价</h3><p>单元：一个可讲述的项目叙事 + 一页状态机 + 一条可验证结果。低成本数字清单；高溢价在校准过的 1v1 结构诊断与反证追问。</p></div>
+    <div class="card"><h3>3. 谁的需求</h3><p>求职者要回复率/讲清项目；评审要可证伪贡献。可删：装饰性插画页、无约束的概念稿堆砌。先删再工具化。</p></div>
+    <div class="card"><h3>4. 极大规模</h3><p>若万人同时要诊断，1v1 不可线性扩展 → 评测集 + 自助打分器 + 抽检校准。从零会先做裁判与样本，而不是先做精美站点。</p></div>
+    <div class="card"><h3>5. 护城河</h3><p>不是静态 PDF，是迭代交付：场景权重、校准日志、拒信反馈回流。对手可抄框架，难抄你的失败案例库与裁判稳定性。</p></div>
+    <div class="card"><h3>6. 目标与坏消息</h3><p>创造可验证的求职表达能力，而非卖焦虑。最坏：变成代做作品集。不愿面对：垂直成交弱于通用简历店。避免沉没成本继续加功能。</p></div>
+    <div class="card"><h3>7. 砍 30% 与危机</h3><p>砍：花哨动效展示、承诺过面话术、无引用的 AI 长评。驱动力：把自己的 HMI 转型案例跑通。危机：售后代改稿 → 立即切换固定轮次边界。</p></div>
+    <div class="card"><h3>结论与行动</h3><p>7 天：上架框架清单草稿 + 1 份脱敏诊断样例；只观察问法分布。成功线/止损线写进 report.md。主线仍是 HMI 作品集投递，本方向验证不得挤占主线每日配额。</p></div>
+  </div>
+</section>
+
+<section id="x100">
+  <h2>第六件事 · 100× 能力（只分析，不改代码）</h2>
+  <p class="sub">基于本站静态交付链路：浏览器端打分器 + 18 库图解 + 手工诊断流程。</p>
+  <div class="card">
+    <p><strong>证据：</strong>当前瓶颈在「人工读作品集 + 写报告」，不是 CSS。单次 1v1 诊断若 90 分钟，吞吐 ≈ 0.7 单/人时。</p>
+    <p><strong>杠杆：</strong>① PDF/URL 自动 Parse（Unstructured/browser-use）② Rubric 自动初评（Promptfoo）③ 仅失败段人工 ④ 评测集回归防裁判漂移。理论：人时降到 10–15 分钟校准 → 约 6–9×；若再加异步批量与标准化档位，接近订单吞吐 20–50×；宣称 100× 需「自助清单转化 + 抽检」混合，而非纯 1v1。</p>
+    <p><strong>验证：</strong>同 10 份脱敏样本，对比人工基线 vs Parse+Rubric+人工校准 的时长、红线召回、买家复购意向（问卷）。本轮未改代码。</p>
+  </div>
+</section>
+
+<section id="risks">
+  <h2>第七件事 · 20 项风险对照（方向 03 × HMI 主线）</h2>
+  <p class="sub">每条：检测信号 → 规避动作。完整展开见 report.md。</p>
+  <div class="grid-2" id="risk-grid">
+    <div class="card"><h3>1 信息过载瘫痪</h3><p>信号：每天刷岗不改案例。动作：本方向只在验证窗研究竞品问法，日常回改 HMI 案例。</p></div>
+    <div class="card"><h3>2 完美主义作品集</h3><p>信号：清单改到第 N 版仍不上架。动作：周五前必须有可发草稿。</p></div>
+    <div class="card"><h3>3 城市过度优化</h3><p>信号：分析成都重庆优劣替代投递。动作：与主线一样先投再看回复率。</p></div>
+    <div class="card"><h3>4 薪酬锚定过高</h3><p>信号：诊断定价只对标顶格。动作：清单低价验证意愿，1v1 另开。</p></div>
+    <div class="card"><h3>5 沉没成本绑游戏</h3><p>信号：诊断话术先讲游戏身份。动作：问题导向开场。</p></div>
+    <div class="card"><h3>6 全有全无转型</h3><p>信号：非 OEM 案例拒绝纳入样例库。动作：接受中间态案例。</p></div>
+    <div class="card"><h3>7 工具跳跃</h3><p>信号：同时研究 Kanzi/Unity/新 Agent 框架。动作：诊断栈冻结为 Parse+LangGraph/Promptfoo。</p></div>
+    <div class="card"><h3>8 确认偏误</h3><p>信号：只收集「作品集服务好卖」。动作：每周记一条不利证据（成交弱）。</p></div>
+    <div class="card"><h3>9 并行分散</h3><p>信号：03 与多个副业同时深挖。动作：单并发，01→02→03。</p></div>
+    <div class="card"><h3>10 外部验证依赖</h3><p>信号：等“感觉准备好”。动作：以上架/咨询数为准。</p></div>
+    <div class="card"><h3>11 年龄焦虑</h3><p>信号：用年龄否定验证。动作：90 天单位看咨询与样例。</p></div>
+    <div class="card"><h3>12 低估量产流程</h3><p>信号：诊断忽略约束页。动作：清单强制「约束/协作」勾选。</p></div>
+    <div class="card"><h3>13 FOMO</h3><p>信号：新 AI 评审工具出现就迁移。动作：非主线不切换。</p></div>
+    <div class="card"><h3>14 短长错位</h3><p>信号：只做能立刻出图的页。动作：每天保留不可见进度（校准一条红线）。</p></div>
+    <div class="card"><h3>15 叙事固化</h3><p>信号：标题仍是「游戏转 HMI 尝试」。动作：改成问题导向。</p></div>
+    <div class="card"><h3>16 准备伪装</h3><p>信号：不断加报告章节。动作：3 样例+清单=可验证。</p></div>
+    <div class="card"><h3>17 比较错位</h3><p>信号：对标车企资深。动作：对标同样转行者路径。</p></div>
+    <div class="card"><h3>18 AI 高估</h3><p>信号：报告无引用。动作：强制页码/原句；标 AI 辅助。</p></div>
+    <div class="card"><h3>19 目标漂移</h3><p>信号：03 验证变成建站审美竞赛。动作：唯一目标=问法数据。</p></div>
+    <div class="card"><h3>20 负面自我对话</h3><p>信号：「还没准备好卖诊断」。动作：先发清单最小动作。</p></div>
+  </div>
+</section>
+
+<section id="models">
+  <h2>第八件事 · 20 思维模型核对 + 补充</h2>
+  <div class="card">
+    <p>已用第一性原理、系统、概率、复利、逆向、二阶、机会成本、边际、均值回归、帕累托、奥卡姆、证实偏差、认知偏误、峰终、福格、地图≠疆域、能力圈、囚徒困境、代理问题、反脆弱核对本站策略（详见 report.md）。</p>
+    <p><strong>补充更贴赛道：</strong>信号检测理论（评审是噪声信道）· 校准（Calibration）· 双盲评审 · 作业到标（Jobs-to-be-Done：买的是“能讲清”不是 PDF）· 范围蠕变控制。</p>
+  </div>
+</section>
+
+<section id="iterations">
+  <h2>第九件事 · 去 AI 味 5 轮迭代</h2>
+  <p class="sub">视觉：米白纸面 + 炭黑墨 + 赤陶批注色（刻意区别于 01 海军珊瑚 / 02 暖石工业绿）。记录见 iterations/ROUND_LOG.md。</p>
+  <div class="grid-2">
+    <div class="card"><h3>R1 去霓虹</h3><p>问题：易滑向紫蓝渐变。改动：米白/赤陶/炭黑。验证：CSS 变量无紫霓虹。</p></div>
+    <div class="card"><h3>R2 去套话</h3><p>问题：空话小标题。改动：证据口径与动作句。验证：文案扫描。</p></div>
+    <div class="card"><h3>R3 可交互</h3><p>问题：静态说明书。改动：场景切换打分器。验证：勾选改档位。</p></div>
+    <div class="card"><h3>R4 结构图</h3><p>问题：缺图示。改动：18 SVG + 三分支。验证：object 可加载。</p></div>
+    <div class="card"><h3>R5 现场质感</h3><p>问题：缺实物感。改动：三张场景图 + 批注圈。验证：assets 与截图。</p></div>
+  </div>
+</section>
+
+<section id="verify">
+  <h2>第十件事 · 价值 / 有效性 / 必要性与数据验证</h2>
+  <p class="sub">验证说明统一放在本末页，不在前面各页零散标注。</p>
+  <div class="card">
+    <h3>为什么做这个网站</h3>
+    <p>把方向 03 的方法论、可交互自检、真实 GitHub 工作流证据和风险边界收成可公开核验的一页，服务「7 天低成本验证」决策，而不是先上架再想标准。</p>
+    <h3>有效性怎么验</h3>
+    <ul class="list-tight">
+      <li>技术：本页与关键资源 HTTP 200；打分器切换场景分值变化；SVG 可加载。</li>
+      <li>内容：18 库均可在 GitHub 打开且 commit 与表内 sha 前缀一致（核验日 2026-12-16）。</li>
+      <li>业务：上架后统计咨询问法（模板 vs 叙事/诊断）；¥29–79 清单是否有人下单（未知则标未知）。</li>
+    </ul>
+    <h3>必要性</h3>
+    <p>没有公开可核验载体时，方向 03 容易停留在“看起来像设计服务”的感觉判断；本站强制证据口径与止损线可见。</p>
+    <h3>数据与客观验证框架</h3>
+    <ul class="list-tight">
+      <li>输入：脱敏 PDF/URL + JD；输出：六段对齐、红线（带引用）、分数、档位。</li>
+      <li>对照：单模型散文评论 vs 本流程结构化输出；人工专家抽检一致率。</li>
+      <li>业务 KPI：咨询数、问法占比、付费转化、售后代改稿率、退款率。</li>
+      <li>失败声明：未实测项保持「实测受限」并给复现命令；禁止用邻近简历店销量外推收入。</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>第五件事备忘 · 部署</h2>
+  <p class="sub">仓库 <code>wulinjun007/sidebiz-03-portfolio-narrative-review</code> · Pages：<code>gh-pages</code> 分支根目录。长文：<a href="report.md">report.md</a>。</p>
+</section>
+</main>
+<footer class="footer wrap">
+  <div>© 方向 03 评审批注台 · 生成日 2026-12-16 America/Los_Angeles · 不代写作品集、不承诺面试结果</div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
