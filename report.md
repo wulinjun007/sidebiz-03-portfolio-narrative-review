@@ -1,6 +1,6 @@
 # 方向 03 长文报告｜作品集叙事框架 + 大厂评审自检 + 1v1 结构诊断
 
-> 生成：2026-12-16 America/Los_Angeles  
+> 研究：2026-12-16 · 迭代：2026-12-17 America/Los_Angeles  
 > 站点：`https://wulinjun007.github.io/sidebiz-03-portfolio-narrative-review/`  
 > 仓库：`https://github.com/wulinjun007/sidebiz-03-portfolio-narrative-review`  
 > 证据纪律：不编造成交；小红书「累计已售」≠月销；闲鱼全店销量不可外推本垂直。
@@ -61,33 +61,34 @@
 **通过**：红线可引用原文；分数可复现；人工退回只重跑失败段
 
 ### 3.2 检索
-- 日期：2026-12-16 America/Los_Angeles  
+- 检索：2026-12-16 · 复核：2026-12-17 America/Los_Angeles  
 - 查询：portfolio review AI、design critique、LLM-as-judge、multi agent document review、rubric evaluation、resume ATS（邻近）等  
 - 评分：业务适配 40% + 本地远程协同 30% + 追踪恢复 20% + 维护许可 10%（Stars 同分参考）  
-- 核验：`getRepository` + `listCommits`；入选 **18**（合格不足 20 则宁缺毋滥）
+- 核验：`getRepository` + `listCommits`；入选 **18**（合格不足 20 则宁缺毋滥）  
+- 2026-12-17 复核：11 个仓库有新 commit，stars 已刷新；**microsoft/autogen 已归档**，维护分 9→2，总分 84→77，排名 #7→#14（同分按业务适配排序）。
 
 ### 3.3 排名摘要
 
 | # | 仓库 | score | sha | 状态 |
 |---|---|---|---|---|
-| 1 | promptfoo/promptfoo | 94 | deffcca | 源码或文档可见 / Top3 试跑：实测受限 |
-| 2 | langchain-ai/langgraph | 92 | 7e673f6 | 源码或文档可见 / Top3 试跑：实测受限 |
-| 3 | langgenius/dify | 90 | 0c286b8 | 源码或文档可见 / Top3 试跑：实测受限 |
-| 4 | crewAIInc/crewAI | 88 | 5b7c413 | 源码或文档可见 |
+| 1 | promptfoo/promptfoo | 94 | 6260a04 | Top3 试跑：实测受限 |
+| 2 | langchain-ai/langgraph | 92 | 4748a0f | Top3 试跑：实测受限 |
+| 3 | langgenius/dify | 90 | 6e1b551 | Top3 试跑：实测受限 |
+| 4 | crewAIInc/crewAI | 88 | bb07bbc | 源码或文档可见 |
 | 5 | Unstructured-IO/unstructured | 86 | 3e9fb76 | 源码或文档可见 |
 | 6 | delip/autorubric | 85 | ed0da56 | 源码或文档可见 |
-| 7 | microsoft/autogen | 84 | 8390985 | 源码或文档可见 |
-| 8 | browser-use/browser-use | 83 | b9e1469 | 源码或文档可见 |
-| 9 | langfuse/langfuse | 82 | 129cdbe | 源码或文档可见 |
-| 10 | cuellarfr/design-skills | 81 | 7e25e66 | 源码或文档可见 |
-| 11 | stanfordnlp/dspy | 80 | f1b0fb5 | 源码或文档可见 |
-| 12 | n8n-io/n8n | 79 | 646dca8 | 源码或文档可见 |
-| 13 | paper-instruments/rubric | 78 | eb0755a | 源码或文档可见 |
-| 14 | Superfuture/design-review | 77 | d4d2609 | 源码或文档可见 |
-| 15 | deepset-ai/haystack | 76 | 88f1592 | 源码或文档可见 |
+| 7 | browser-use/browser-use | 83 | 68dd14f | 源码或文档可见 |
+| 8 | langfuse/langfuse | 82 | a04b52d | 源码或文档可见 |
+| 9 | cuellarfr/design-skills | 81 | 7e25e66 | 源码或文档可见 |
+| 10 | stanfordnlp/dspy | 80 | f1b0fb5 | 源码或文档可见 |
+| 11 | n8n-io/n8n | 79 | 1a2866d | 源码或文档可见 |
+| 12 | paper-instruments/rubric | 78 | eb0755a | 源码或文档可见 |
+| 13 | Superfuture/design-review | 77 | d4d2609 | 源码或文档可见 |
+| 14 | microsoft/autogen | 77 | 8390985 | 已归档 · 维护分 9→2（#7→#14） |
+| 15 | deepset-ai/haystack | 76 | 902e6f0 | 源码或文档可见 |
 | 16 | microsoft/LLM-Rubric | 75 | 030ab16 | 源码或文档可见 |
-| 17 | pydantic/pydantic-ai | 74 | 46b7a55 | 源码或文档可见 |
-| 18 | All-Hands-AI/OpenHands | 73 | fe69a36 | 源码或文档可见 |
+| 17 | pydantic/pydantic-ai | 74 | 9a4dfcb | 源码或文档可见 |
+| 18 | All-Hands-AI/OpenHands | 73 | c4c494a | 源码或文档可见 |
 
 完整机制/借用/where/cmd 见站点表与 `samples/repos.json`。
 
@@ -118,9 +119,10 @@ cd dify/docker && cp .env.example .env && docker compose up -d
 ---
 
 ## 5. 第五件事：视觉与部署
-- 风格：米白纸面 / 炭黑墨 / 赤陶批注（≠01 海军珊瑚，≠02 暖石工业绿）  
-- 交互：场景切换自检打分器、三分支 Tab、18 SVG  
-- 部署：`gh-pages` 分支，无自定义 Actions
+- 风格（v2 · 2026-12-17）：Apple Keynote 深色 Bento × 米白评审纸报告卡 × 赤陶批注色（≠01 海军珊瑚，≠02 暖石工业绿）；系统字体（SF Pro / 苹方）零外链  
+- 视觉：真实中文评审报告卡、评分环、三分支节点图、吞吐杠杆图替换旧 AI 场景图（旧线上 3 张图曾 404）；删除 600KB 无用 base64 与 18 张旧 SVG  
+- 交互：场景加权自检打分器（实时算分 + 档位阶梯 + 红线）、三分支 Tab（支持方向键）、工作台类别筛选与详情折叠、滚动揭示与 `prefers-reduced-motion`  
+- 部署：`gh-pages` 分支根目录，无自定义 Actions；站点含 11 个章节与全球参考坐标（ADPList / IxDF / UX Design Institute / NN/g）
 
 ---
 
@@ -134,8 +136,8 @@ cd dify/docker && cp .env.example .env && docker compose up -d
 
 ---
 
-## 9. 五轮去 AI 味
-见 `iterations/ROUND_LOG.md`。
+## 9. 六轮去 AI 味
+见 `iterations/ROUND_LOG.md`（R1–R5 历史 + R6 Apple Keynote 重构）。
 
 ---
 

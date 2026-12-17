@@ -41,3 +41,10 @@
 - index.html / styles.css / app.js / diagrams/repo-01.svg / report.md / branch-flows.svg → HTTP 200
 - 仓库：https://github.com/wulinjun007/sidebiz-03-portfolio-narrative-review （main + gh-pages）
 - 未创建自定义 Actions workflow；使用 gh-pages 分支静态部署
+
+## R6 · 2026-12-17｜Apple Keynote 重构（v2）
+- 发现：线上 3 张 AI 场景图（assets/*-web.jpg）全部 404（base64 仅存在未引用的 assets-data-*.js）；Hero 网格被图片固有宽度撑坏；AI 生成图含乱码文字；页面信息密度高、扫读弱。
+- 改动：重写 `index.html` / `styles.css` / `app.js`；深色 Bento 幻灯片 + 米白评审纸报告卡 + 赤陶批注色；系统字体栈（零外部字体请求）；真实中文数据可视化（66 分评审卡、评分环、三分支节点图、吞吐杠杆条、设计系统色板/动效曲线）；删除 600KB 无用 base64 与 18 张旧 SVG；补充「全球坐标」4 个公开参考（ADPList / IxDF / UX Design Institute / NN/g）。
+- 动效：160ms hover / 320ms 进入 / 560ms 展开，`cubic-bezier(.22,1,.36,1)`，仅 transform / opacity；IntersectionObserver 揭示；`prefers-reduced-motion` 下全部关闭；支持键盘方向键切换分支。
+- 数据复核（2026-12-17）：18 库逐库 `gh api` 核验；11 个仓库有新 commit，stars 刷新；microsoft/autogen 已归档 → 维护分 9→2、总分 84→77、排名 #7→#14；`samples/repos.json`、`repos-data.js`、`samples/verified-repos.json`、`report.md` 同步。
+- 验证：本地 1280×720 与 390×844 逐段截图检查；无横向溢出（scrollWidth ≤ innerWidth）；无外部资源请求；打分器切换场景权重与勾选算分/档位/重置通过；工作台筛选（全部 18 / 设计评审 2）与详情展开通过；键盘 ArrowLeft/Right 切换三分支通过。
